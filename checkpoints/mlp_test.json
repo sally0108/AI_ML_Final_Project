@@ -1,0 +1,161 @@
+{
+  "labels": [
+    "lunge",
+    "pushup",
+    "squat"
+  ],
+  "correct": 11,
+  "total": 12,
+  "accuracy": 0.9166666666666666,
+  "confusion": [
+    [
+      3,
+      0,
+      1
+    ],
+    [
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      4
+    ]
+  ],
+  "predictions": [
+    {
+      "file": "KakaoTalk_20261220_185341749.npz",
+      "actual": "lunge",
+      "prediction": "lunge",
+      "probabilities": [
+        0.7242840528488159,
+        0.012390101328492165,
+        0.2633257508277893
+      ],
+      "windows": 5
+    },
+    {
+      "file": "KakaoTalk_20261220_185344992.npz",
+      "actual": "lunge",
+      "prediction": "lunge",
+      "probabilities": [
+        0.6842381358146667,
+        0.009397022426128387,
+        0.30636486411094666
+      ],
+      "windows": 6
+    },
+    {
+      "file": "KakaoTalk_20261220_185347184.npz",
+      "actual": "lunge",
+      "prediction": "lunge",
+      "probabilities": [
+        0.5015912055969238,
+        0.005228472873568535,
+        0.4931803345680237
+      ],
+      "windows": 4
+    },
+    {
+      "file": "KakaoTalk_20261220_185350129.npz",
+      "actual": "lunge",
+      "prediction": "squat",
+      "probabilities": [
+        0.37302714586257935,
+        0.0030902689322829247,
+        0.623882532119751
+      ],
+      "windows": 4
+    },
+    {
+      "file": "KakaoTalk_20261220_185352432.npz",
+      "actual": "pushup",
+      "prediction": "pushup",
+      "probabilities": [
+        0.018211234360933304,
+        0.9680498838424683,
+        0.013738909736275673
+      ],
+      "windows": 1
+    },
+    {
+      "file": "KakaoTalk_20261220_185405070.npz",
+      "actual": "pushup",
+      "prediction": "pushup",
+      "probabilities": [
+        0.00010891240526689216,
+        0.9996461272239685,
+        0.00024508798378519714
+      ],
+      "windows": 3
+    },
+    {
+      "file": "KakaoTalk_20261220_185409073.npz",
+      "actual": "pushup",
+      "prediction": "pushup",
+      "probabilities": [
+        0.00013718381524085999,
+        0.9995168447494507,
+        0.0003459401777945459
+      ],
+      "windows": 2
+    },
+    {
+      "file": "KakaoTalk_20261220_185452722.npz",
+      "actual": "pushup",
+      "prediction": "pushup",
+      "probabilities": [
+        0.00040896516293287277,
+        0.9992589950561523,
+        0.00033198570599779487
+      ],
+      "windows": 2
+    },
+    {
+      "file": "KakaoTalk_20261220_185413901.npz",
+      "actual": "squat",
+      "prediction": "squat",
+      "probabilities": [
+        0.26868653297424316,
+        0.007410313934087753,
+        0.7239031791687012
+      ],
+      "windows": 5
+    },
+    {
+      "file": "KakaoTalk_20261220_185419265.npz",
+      "actual": "squat",
+      "prediction": "squat",
+      "probabilities": [
+        0.048094600439071655,
+        0.004527106881141663,
+        0.9473782777786255
+      ],
+      "windows": 4
+    },
+    {
+      "file": "KakaoTalk_20261220_185423928.npz",
+      "actual": "squat",
+      "prediction": "squat",
+      "probabilities": [
+        0.04089139401912689,
+        0.0023063533008098602,
+        0.9568021893501282
+      ],
+      "windows": 4
+    },
+    {
+      "file": "KakaoTalk_20261220_185428174.npz",
+      "actual": "squat",
+      "prediction": "squat",
+      "probabilities": [
+        0.1835205852985382,
+        0.0009286198182962835,
+        0.8155508041381836
+      ],
+      "windows": 4
+    }
+  ]
+}

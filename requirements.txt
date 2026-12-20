@@ -1,0 +1,7 @@
+numpy==1.26.4
+torch==2.8.0
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+pytubefix==11.4.0
+imageio-ffmpeg==0.6.0
+Pillow==11.3.0
